@@ -1,0 +1,11 @@
+{
+  "id": "openclaw-memory-sqlite",
+  "name": "Memory SQLite",
+  "description": "Local-first memory plugin using sqlite-vec + FTS5 + RRF fusion",
+  "version": "2026.5.2",
+  "entry": "./dist/index.js",
+  "contracts": {
+    "tools": ["memory_search", "memory_store", "memory_forget", "memory_stats"],
+    "slots": ["memory"]
+  }
+}

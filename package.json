@@ -1,0 +1,32 @@
+{
+  "name": "openclaw-memory-sqlite",
+  "version": "2026.5.2",
+  "description": "Local-first memory plugin for OpenClaw. sqlite-vec + FTS5 + RRF fusion. No LanceDB. No cloud APIs. Rootless Podman ready.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["openclaw", "openclaw-plugin", "memory", "sqlite", "sqlite-vec", "rag", "local-first"],
+  "peerDependencies": {
+    "openclaw": ">=2026.4.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.0.0",
+    "sqlite-vec": "^0.1.6"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "openclaw": {
+    "extensions": ["./dist/index.js"]
+  }
+}
